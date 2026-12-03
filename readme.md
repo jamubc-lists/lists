@@ -13,6 +13,6 @@ This index updates itself every day from the public repositories of [jamubc-list
 
 ## Developer Tools
 
-- [Awesome GitHub Similar Repository Finders](https://github.com/jamubc-lists/awesome-github-similar-repository-finders#readme) - Tools that find GitHub repositories similar to a given repository.
+- [Awesome GitHub Discovery](https://github.com/jamubc-lists/awesome-github-discovery#readme) - Tools for discovering similar and related repositories on GitHub.
 
 <!-- index:end -->
